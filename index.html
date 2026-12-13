@@ -520,8 +520,10 @@ $("b-share").onclick=()=>{const url=location.origin+location.pathname+"?lang="+l
   copy()};
 $("b-buy").onclick=()=>{show("s-report");paintReport()};
 $("b-back-res").onclick=()=>show("s-result");
-document.addEventListener("keydown",e=>{if(cur!=="s-quiz")return;const k=e.key.toLowerCase(),bs=$("q-opts").querySelectorAll("button");
-  const n=(k==="a"||k==="1")?0:(k==="b"||k==="2")?1:-1;if(n>=0&&bs[n])bs[n].click()});
+document.addEventListener("keydown",e=>{if(cur!=="s-quiz"||e.ctrlKey||e.metaKey||e.altKey||(e.target&&e.target.tagName==="SELECT"))return;
+  // 한글 입력 상태에서는 e.key가 "ㅁ","ㅠ"로 오므로 자판 위치(e.code)도 함께 본다
+  const k=(e.key||"").toLowerCase(),c=e.code||"",bs=$("q-opts").querySelectorAll("button");
+  const n=(c==="KeyA"||c==="Digit1"||c==="Numpad1"||k==="a"||k==="1"||k==="ㅁ")?0:(c==="KeyB"||c==="Digit2"||c==="Numpad2"||k==="b"||k==="2"||k==="ㅠ")?1:-1;if(n>=0&&bs[n]){e.preventDefault();bs[n].click()}});
 Object.assign(L.ko,{fine:"재미로 해보는 테스트입니다. 타당화된 심리검사나 진단 도구가 아니며, 유통기한은 예측이 아니라 점수를 연도로 바꾼 값입니다. 응답은 저장하거나 전송하지 않습니다.",locked0:"위험한 선택이 없었습니다. 리포트에서 지켜야 할 것을 확인하세요",back2:"돌아가기",bot:"안녕, 인간. 네 자리, 내가 가져가도 될까?",taunts:["천천히 골라. 나는 안 지쳐.","네가 고민하는 동안 나는 보고서 세 개 썼어.","솔직하게 골라. 어차피 나는 다 알아."],kbd:"키보드 A, B로도 고를 수 있어요",adL:"광고 자리 (예시)"});
 Object.assign(L.en,{fine:"Just for fun. This is not a validated psychological test or a diagnostic tool, and the date is your score converted into a year, not a forecast. Your answers are not stored or sent anywhere.",locked0:"No risky choices. Open the report to see what to keep doing",back2:"Go back",bot:"Hi, human. Mind if I take your job?",taunts:["Take your time. I don't get tired.","While you were thinking, I wrote three reports.","Be honest. I'll know anyway."],kbd:"You can also press A or B",adL:"Ad slot (example)"});
 Object.assign(L.es,{fine:"Solo por diversión. No es un test psicológico validado ni una herramienta de diagnóstico, y la fecha no es una predicción: es tu puntuación convertida en un año. Tus respuestas no se guardan ni se envían.",locked0:"Ninguna decisión arriesgada. Abre el informe para ver qué conservar",back2:"Volver",bot:"Hola, humano. ¿Te importa si me quedo con tu trabajo?",taunts:["Tómate tu tiempo. Yo no me canso.","Mientras lo pensabas, escribí tres informes.","Sé sincero. Igual me voy a enterar."],kbd:"También puedes pulsar A o B",adL:"Espacio publicitario (ejemplo)"});
