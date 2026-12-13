@@ -1,7 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://quiz.deskinkorea.com/</loc></url>
-  <url><loc>https://quiz.deskinkorea.com/?lang=en</loc></url>
-  <url><loc>https://quiz.deskinkorea.com/?lang=es</loc></url>
-  <url><loc>https://quiz.deskinkorea.com/?lang=zh</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://quiz.deskinkorea.com/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://quiz.deskinkorea.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quiz.deskinkorea.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quiz.deskinkorea.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://quiz.deskinkorea.com/zh/"/>
+  </url>
+  <url><loc>https://quiz.deskinkorea.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://quiz.deskinkorea.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quiz.deskinkorea.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quiz.deskinkorea.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://quiz.deskinkorea.com/zh/"/>
+  </url>
+  <url><loc>https://quiz.deskinkorea.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://quiz.deskinkorea.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quiz.deskinkorea.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quiz.deskinkorea.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://quiz.deskinkorea.com/zh/"/>
+  </url>
+  <url><loc>https://quiz.deskinkorea.com/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://quiz.deskinkorea.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quiz.deskinkorea.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://quiz.deskinkorea.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://quiz.deskinkorea.com/zh/"/>
+  </url>
 </urlset>
